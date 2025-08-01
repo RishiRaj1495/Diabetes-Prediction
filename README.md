@@ -1,4 +1,4 @@
-# Diabetes Prediction using Machine Learning with Python 🐍
+# Diabetes Prediction using Machine Learning with Python 💻🐍
 
 A machine learning project that predicts diabetes using patient health data with Python and scikit-learn.
 
@@ -145,4 +145,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Note**: This model is for educational and research purposes. Always consult healthcare professionals for medical diagnosis and treatment decisions.
 
-[1] https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/82798808/ccfbbd40-4a8b-43b3-8be3-68b448bf1551/DiabeticPredictor.ipynb
